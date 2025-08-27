@@ -1,0 +1,10 @@
+package dev.rene.tfm.models
+
+import com.google.gson.annotations.SerializedName
+
+data class Categoria(
+    @SerializedName("nom_categoria")
+    var nomCategoria: String,
+    @SerializedName("img_categoria")
+    var imgCategoria: String
+)

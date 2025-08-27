@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "473575875565",
+    "project_id": "fir-lite-bc070",
+    "storage_bucket": "fir-lite-bc070.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:473575875565:android:b7e7221fe2498cb0af7de4",
+        "android_client_info": {
+          "package_name": "dev.rene.tfm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCe_Vgp8GLwVS5YJ0bOLNhnIXBOz63kswg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
