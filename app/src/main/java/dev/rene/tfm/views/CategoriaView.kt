@@ -201,7 +201,7 @@ fun CategoriaScreen(
     ) {
         items(listaCategorias)
         {
-            it ->
+            ListaIt ->
             Card(
                 modifier = Modifier
                     .fillMaxSize()
@@ -224,7 +224,7 @@ fun CategoriaScreen(
                             .padding(end = 8.dp)
                             .align(Alignment.TopEnd),
                         onClick = {
-                            viewModel.borrarCategoria(it.nomCategoria)
+                            viewModel.borrarCategoria(ListaIt.nomCategoria)
                         }
                     ) {
                         Icon(
@@ -244,7 +244,7 @@ fun CategoriaScreen(
                                 .height(170.dp)
                                 .padding(8.dp),
                             contentScale = ContentScale.Fit,
-                            model = "${Constantes.PATH_IMG_CATEGORIAS}${it.imgCategoria}",
+                            model = "${Constantes.PATH_IMG_CATEGORIAS}${ListaIt.imgCategoria}",
                             contentDescription = "categoria",
                             alignment = Alignment.Center
                         )
@@ -254,7 +254,7 @@ fun CategoriaScreen(
                                 .fillMaxSize()
                                 .background(color = colorResource(id = R.color.gris_oscuro))
                                 .padding(12.dp),
-                            text = it.nomCategoria.toUpperCase(),
+                            text = ListaIt.nomCategoria.toUpperCase(),
                             textAlign = TextAlign.Center,
                             style = TextStyle(
                                 fontSize = 26.sp,
