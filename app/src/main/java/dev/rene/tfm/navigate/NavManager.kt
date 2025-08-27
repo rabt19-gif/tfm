@@ -14,8 +14,6 @@ import dev.rene.tfm.views.InicioView
 import dev.rene.tfm.views.InitialScreen
 import dev.rene.tfm.views.PlatilloView
 import dev.rene.tfm.views.LoginScreen
-//import com.google.firebase.auth.FirebaseAuth
-//import com.google.firebase.firestore.FirebaseFirestore
 
 
 @Composable

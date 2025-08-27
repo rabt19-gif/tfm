@@ -12,8 +12,6 @@ import com.google.firebase.auth.FirebaseAuth
 import dev.rene.tfm.navigate.NavManager
 import dev.rene.tfm.ui.theme.TFMTheme
 import com.google.firebase.auth.ktx.auth
-//import com.google.firebase.firestore.FirebaseFirestore
-//import com.google.firebase.firestore.ktx.firestore
 import com.google.firebase.ktx.Firebase
 
 class MainActivity : ComponentActivity() {

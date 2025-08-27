@@ -1,6 +1,6 @@
 package dev.rene.tfm.views
 
-import android.window.SplashScreen
+
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
